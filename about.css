@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #06161c;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.site-header {
+    background-color: #ffffff;
+    color: #000000;
+    padding: 20px 50px;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 30px;
+}
+
+.logo-container {
+    display: grid;
+    place-items: center;
+}
+
+.site-logo {
+    height: 90px;
+    width: auto;
+    display: block;
+}
+
+.main-navigation ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+
+.main-navigation ul li a {
+    color: #000000;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.main-navigation ul li a:hover {
+    color: #666666;
+}
+
+.login-link {
+    color: #000000;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.login-link:hover {
+    text-decoration: underline;
+}
+.main-content {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr; 
+    grid-template-rows: auto auto;
+    padding: 60px 100px;
+    gap: 50px;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.image-container {
+    display: grid;
+    place-items: center;
+    width: 100%;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 1200px;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.about-text-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 35px; 
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+}
+
+.about-text-container p {
+    font-size: 22px; 
+    line-height: 1.7; 
+    color: #cbdad1;
+    text-align: justify;
+}
+
+@media (max-width: 1200px) {
+    .site-header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 20px;
+    }
+    
+    .main-navigation ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .main-content {
+        padding: 40px 30px;
+        gap: 40px;
+    }
+    
+    .about-text-container p {
+        font-size: 19px;
+        text-align: left;
+    }
+}

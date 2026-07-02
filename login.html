@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sportlife - Login</title>
+    <link rel="stylesheet" href="auth.css">
+</head>
+<body>
+    
+    <div class="auth-grid-view">
+        
+        <a href="index.html" class="window-close-trigger">✕</a>
+
+        <div class="brand-display-wrapper">
+            <a href="index.html">
+                <img src="img/logo.png" alt="Sportlife Performance & Style" class="brand-img-element">
+            </a>
+        </div>
+
+        <h1 class="form-heading-title">FAZER LOGIN OU CRIAR CONTA</h1>
+        <p class="form-context-description">Aproveite acesso exclusivo a produtos, experiências, ofertas e mais.</p>
+
+        <div class="social-connect-row-grid">
+            <button type="button" class="social-oauth-btn">
+                <img src="img/google.png" alt="Google">
+            </button>
+            <button type="button" class="social-oauth-btn">
+                <img src="img/facebook.png" alt="Facebook">
+            </button>
+            <button type="button" class="social-oauth-btn">
+                <img src="img/apple.png" alt="Apple">
+            </button>
+        </div>
+
+        <form class="interactive-form-grid">
+            
+            <div class="form-input-field-group variant-invalid-error">
+                <input type="email" id="email-field" placeholder=" " required>
+                <label for="email-field">ENDEREÇO DE E-MAIL *</label>
+                <span class="validation-status-cross">✕</span>
+                <span class="error-validation-caption">Preenche este campo</span>
+            </div>
+
+            <div class="form-input-field-group">
+                <input type="password" id="password-field" placeholder=" " required>
+                <label for="password-field">SENHA *</label>
+            </div>
+
+            <button type="submit" class="auth-action-submit-btn">
+                PROSSEGUIR <span>&rarr;</span>
+            </button>
+        </form>
+
+        <footer class="toggle-auth-screen-footer">
+            <p>Novo na Sportlife ? <a href="register.html">Criar uma conta </a></p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
